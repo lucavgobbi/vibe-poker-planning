@@ -783,6 +783,13 @@ input:focus {
   font-size: 0.95rem;
 }
 
+.footer-links {
+  display: inline-flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.25rem;
+}
+
 .footer-link,
 .footer-copy {
   display: inline-flex;

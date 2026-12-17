@@ -1,5 +1,7 @@
 # Vibe Poker Planning
 
+[![Buy me a coffee](https://img.buymeacoffee.com/button-api/?text=Buy%20me%20a%20coffee&emoji=&slug=lucavgobbi&button_colour=FFDD00&font_colour=000000&font_family=Cookie&outline_colour=000000&coffee_colour=ffffff)](https://www.buymeacoffee.com/lucavgobbi)
+
 Realtime planning poker — no accounts, no sign-up, just a URL.
 
 Built with React 19 + Vite and a Cloudflare Durable Object backend for realtime WebSocket state.
